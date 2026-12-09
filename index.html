@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#09070d" />
-  <meta name="description" content="Retrouve les groupes illégaux, entreprises et actualités de DestinyFA." />
+  <meta name="description" content="Retrouve les groupes illégaux, actualités et règlements de DestinyFA." />
   <title>DESTINY FA — Écris ta propre histoire</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,27 +13,32 @@
 </head>
 <body>
   <header class="topbar" id="top">
-    <a class="brand" href="#top" aria-label="Destiny FA, accueil"><span class="brand-mark">D</span><span class="brand-name">DEST<span>INY</span></span></a>
+    <a class="brand" href="#top" aria-label="Destiny, accueil"><img class="logo-image" src="assets/destiny-logo.svg" alt="DESTINY"></a>
     <button class="mobile-menu" id="mobileMenu" aria-label="Ouvrir le menu">☰</button>
-    <nav class="main-nav" id="mainNav"><a class="nav-link active" href="#top">⌂ <span>Accueil</span></a><a class="nav-link" href="#factions">◈ <span>Groupes illégaux</span></a><a class="nav-link" href="#entreprises">▣ <span>Entreprises</span></a><a class="nav-link" href="#actualites">▤ <span>Actualités</span></a></nav>
-    <a class="discord-button" href="#factions">Découvrir le serveur <span>↗</span></a>
+    <nav class="main-nav" id="mainNav">
+      <a class="nav-link active" href="#top">⌂ <span>Accueil</span></a>
+      <a class="nav-link" href="#factions">◈ <span>Groupes illégaux</span></a>
+      <a class="nav-link" href="reglement.html">▤ <span>Règlement illégal</span></a>
+      <a class="nav-link" href="#actualites">▤ <span>Actualités</span></a>
+    </nav>
+    <a class="discord-button" href="#factions">Découvrir les factions <span>↗</span></a>
   </header>
 
   <main>
     <section class="hero page-wrap">
       <div class="hero-copy">
-        <div class="brand-hero"><span class="brand-mark">D</span><span class="brand-name">DEST<span>INY</span></span></div>
+        <div class="brand-hero"><img class="logo-image hero-logo" src="assets/destiny-logo.svg" alt="DESTINY"></div>
         <p class="eyebrow"><span class="live-dot"></span> SERVEUR ROLEPLAY • LOS SANTOS</p>
         <h1>Écris ta propre histoire<br><span>à Los Santos.</span></h1>
-        <p class="hero-description">Un univers où chaque rencontre compte. Découvre les factions, les entreprises et les opportunités qui t'attendent sur DestinyFA.</p>
-        <div class="hero-actions"><a class="button button-light" href="#factions">Découvrir les factions <span>→</span></a><a class="button button-discord" href="#entreprises"><span class="discord-icon">◉</span><span><b>Explorer DestinyFA</b><small>Factions, entreprises & actualités</small></span></a></div>
+        <p class="hero-description">Un univers où chaque rencontre compte. Découvre les factions, le règlement illégal et les opportunités qui t'attendent sur DestinyFA.</p>
+        <div class="hero-actions"><a class="button button-light" href="#factions">Découvrir les factions <span>→</span></a><a class="button button-discord" href="reglement.html"><span class="discord-icon">▤</span><span><b>Règlement illégal</b><small>Consulter les règles officielles</small></span></a></div>
         <div class="hero-footnote"><span>UNIVERS IMMERSIF</span><i></i><span>COMMUNAUTÉ PASSIONNÉE</span><i></i><span>ROLEPLAY LONG TERME</span></div>
       </div>
       <aside class="welcome-card">
         <div class="card-topline"><span class="version">DESTINY FA</span><span class="updated">GUIDE DES FACTIONS</span></div>
         <h2>Bienvenue dans<br>un nouvel univers.</h2>
         <p class="quote">« Chaque choix écrit une nouvelle page. Trouve ta place, bâtis ta réputation et fais évoluer Los Santos. »</p>
-        <div class="welcome-feature"><div class="feature-icon">✦</div><div><strong>Un monde en mouvement</strong><small>Factions et entreprises suivies par catégorie.</small></div></div>
+        <div class="welcome-feature"><div class="feature-icon">✦</div><div><strong>Un monde en mouvement</strong><small>Les factions sont présentées par catégorie.</small></div></div>
         <div class="welcome-feature"><div class="feature-icon pink-icon">◉</div><div><strong>Ta prochaine histoire commence ici</strong><small>Consulte les places disponibles avant de nous rejoindre.</small></div></div>
         <a class="card-link" href="#factions">Voir les groupes <span>↗</span></a>
       </aside>
@@ -46,12 +51,13 @@
       <p class="staff-note">Les statuts et places sont communiqués par l'équipe DestinyFA. Les groupes réservés au staff ne sont pas ouverts aux candidatures.</p>
     </section>
 
-    <section class="content-section companies-section" id="entreprises"><div class="page-wrap"><div class="section-heading"><div><p class="eyebrow">L'ÉCONOMIE DE LOS SANTOS</p><h2>Entreprises <span>& activités</span></h2><p class="section-intro">Les établissements et métiers qui font vivre la ville.</p></div></div><div id="companyList" class="company-grid"></div></div></section>
-
-    <section class="content-section page-wrap" id="actualites"><div class="section-heading"><div><p class="eyebrow">LA VIE DU SERVEUR</p><h2>Dernières <span>actualités</span></h2><p class="section-intro">Les informations et comptes rendus partagés par l'équipe.</p></div></div><div id="reportsList" class="reports-grid"></div></section>
+    <section class="content-section page-wrap" id="actualites">
+      <div class="section-heading"><div><p class="eyebrow">LA VIE DU SERVEUR</p><h2>Dernières <span>actualités</span></h2><p class="section-intro">Les informations et comptes rendus partagés par l'équipe.</p></div></div>
+      <div id="reportsList" class="reports-grid"></div>
+    </section>
   </main>
 
-  <footer class="footer"><a class="brand" href="#top"><span class="brand-mark">D</span><span class="brand-name">DEST<span>INY</span></span></a><span>© <span id="year"></span> DESTINY FA — Los Santos Roleplay</span><a href="#top">Retour en haut ↑</a></footer>
+  <footer class="footer"><a class="brand" href="#top"><img class="logo-image footer-logo" src="assets/destiny-logo.svg" alt="DESTINY"></a><span>© <span id="year"></span> DESTINY FA — Los Santos Roleplay</span><a href="#top">Retour en haut ↑</a></footer>
   <script src="app.js"></script>
 </body>
 </html>
