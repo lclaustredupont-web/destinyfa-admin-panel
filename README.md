@@ -1,15 +1,15 @@
 # DESTINY FA — site vitrine
 
-Page publique responsive pour présenter DestinyFA, ses groupes illégaux, ses entreprises et ses actualités. La direction artistique s'inspire de la référence fournie : fond sombre, rose/violet, navigation arrondie et grand bloc d'accueil.
+La page **Règlement illégal** est accessible depuis la navigation du site et reprend le texte transmis par le propriétaire du serveur. Pour la consulter, ouvre `reglement.html` après le déploiement.
 
-## Aperçu local
-
-Ouvrir `index.html` dans un navigateur.
+Le document est conservé tel qu'envoyé (y compris les formulations d'origine) et affiché en lecture seule. La page est compatible mobile.
 
 ## Publication
 
-Le site peut être publié avec GitHub Pages depuis **Settings → Pages**, en choisissant la branche `main` et le dossier `/ (root)`. Le dépôt est privé : vérifie que l'offre GitHub de ton compte autorise Pages pour les dépôts privés, ou rends le dépôt public si tu veux une publication publique gratuite.
+Les fichiers `reglement.html` et `reglement.css` doivent être déployés avec le reste du site sur GitHub Pages.
 
-## Important : données et permissions
+## Modification du statut d'un groupe
 
-Cette version est une vitrine statique et affiche des données intégrées au site. Elle ne contient pas encore de base de données partagée ni de connexion staff. Pour que les changements soient visibles par tous et réservés à des membres autorisés, il faudra ajouter une authentification et une base de données avec des règles d'accès côté serveur (par exemple Supabase). Ne place aucun secret d'administration dans les fichiers publics.
+Il n'y a pas encore de compte staff ni de panneau sécurisé. Pour mettre à jour un statut provisoirement : dans GitHub, ouvre `app.js`, clique sur le crayon, puis dans `defaultData` change `taken:false` en `taken:true` (pris) ou l'inverse (disponible) pour le groupe voulu. Enregistre avec **Commit changes**. Après le redéploiement GitHub Pages, la modification sera visible par tous.
+
+Pour donner à certains membres un accès de modification sans accès au dépôt, il faudra ajouter une connexion staff et une base de données avec autorisations côté serveur. Ne partage pas les identifiants GitHub pour permettre à quelqu'un de modifier un statut.
