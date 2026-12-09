@@ -1,0 +1,89 @@
+<!doctype lang="fr">
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DESTINY FA — Direction administrative</title>
+  <meta name="description" content="Tableau de gestion des groupes illégaux et comptes rendus des entreprises DestinyFA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#dashboard" aria-label="Accueil Destiny">
+      <span class="brand-mark">D</span><span>DESTINY<span class="accent">FA</span></span>
+    </a>
+    <nav class="nav">
+      <button class="nav-item active" data-view="dashboard"><span>◫</span> Tableau de bord</button>
+      <button class="nav-item" data-view="illegal"><span>◆</span> Groupes illégaux</button>
+      <button class="nav-item" data-view="companies"><span>▣</span> Entreprises</button>
+      <button class="nav-item" data-view="reports"><span>▤</span> Comptes rendus</button>
+    </nav>
+    <div class="sidebar-footer">
+      <span class="status-dot"></span>
+      <div><strong>Staff connecté</strong><small>Administration</small></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-button" id="menuButton" aria-label="Ouvrir le menu">☰</button>
+      <div>
+        <p class="eyebrow">DESTINY FA / ADMINISTRATION</p>
+        <h1 id="pageTitle">Tableau de bord</h1>
+      </div>
+      <button class="primary-button" id="newReportButton"><span>＋</span> Nouveau rapport</button>
+    </header>
+
+    <section class="view active" id="dashboardView">
+      <div class="hero-card">
+        <div class="hero-copy">
+          <span class="tag">SERVEUR ROLEPLAY</span>
+          <h2>Gérez les factions<br><span>avec précision.</span></h2>
+          <p>Suivi des groupes illégaux, capacité des factions et activité administrative des entreprises.</p>
+          <button class="primary-button" data-go="illegal">Voir les groupes</button>
+        </div>
+        <div class="hero-orbit"><span>D</span></div>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card"><div class="stat-icon purple">◆</div><div><span>Groupes illégaux</span><strong id="occupiedStat">0</strong><small id="capacityStat">places prises</small></div></article>
+        <article class="stat-card"><div class="stat-icon blue">▣</div><div><span>Entreprises</span><strong id="companyStat">0</strong><small>référencées</small></div></article>
+        <article class="stat-card"><div class="stat-icon pink">▤</div><div><span>Comptes rendus</span><strong id="reportStat">0</strong><small>ce mois-ci</small></div></article>
+      </div>
+
+      <div class="dashboard-grid">
+        <article class="panel"><div class="panel-header"><div><p class="eyebrow">SITUATION</p><h3>Occupation des catégories</h3></div></div><div id="categoryBars" class="category-bars"></div></article>
+        <article class="panel"><div class="panel-header"><div><p class="eyebrow">ACTIVITÉ</p><h3>Derniers rapports</h3></div></div><div id="recentReports" class="activity-list"></div></article>
+      </div>
+    </section>
+
+    <section class="view" id="illegalView">
+      <div class="toolbar">
+        <div><p class="eyebrow">LISTE OFFICIELLE</p><h2>Groupes illégaux</h2></div>
+        <button class="outline-button" id="resetDataButton">Réinitialiser</button>
+      </div>
+      <div id="groupsContainer" class="groups-grid"></div>
+    </section>
+
+    <section class="view" id="companiesView">
+      <div class="toolbar"><div><p class="eyebrow">REGISTRE</p><h2>Entreprises</h2></div><button class="primary-button" id="addCompanyButton">＋ Ajouter</button></div>
+      <div class="company-layout"><div id="companyList" class="company-list"></div></div>
+    </section>
+
+    <section class="view" id="reportsView">
+      <div class="toolbar"><div><p class="eyebrow">DOCUMENTATION</p><h2>Comptes rendus</h2></div><button class="primary-button" id="createReportButton">＋ Nouveau rapport</button></div>
+      <div id="reportsList" class="reports-list"></div>
+    </section>
+  </main>
+
+  <dialog id="reportDialog" class="modal"><form id="reportForm"><div class="modal-header"><div><p class="eyebrow">NOUVEAU DOCUMENT</p><h2>Compte rendu</h2></div><button type="button" class="icon-button" data-close="reportDialog">×</button></div><div class="form-grid"><label>Titre<input name="title" required placeholder="Ex : Contrôle du poste de police" /></label><label>Entreprise<input name="company" placeholder="Ex : Bennys" /></label><label class="full">Catégorie<select name="category"><option>Entreprise</option><option>Groupe illégal</option><option>Administration</option><option>Événement</option></select></label><label class="full">Compte rendu<textarea name="content" required rows="7" placeholder="Décrivez les faits, décisions et prochaines actions..."></textarea></label></div><div class="modal-actions"><button type="button" class="outline-button" data-close="reportDialog">Annuler</button><button type="submit" class="primary-button">Enregistrer</button></div></form></dialog>
+
+  <dialog id="companyDialog" class="modal"><form id="companyForm"><div class="modal-header"><div><p class="eyebrow">REGISTRE</p><h2>Entreprise</h2></div><button type="button" class="icon-button" data-close="companyDialog">×</button></div><div class="form-grid"><label>Nom<input name="name" required placeholder="Nom de l'entreprise" /></label><label>Activité<input name="activity" required placeholder="Ex : Concessionnaire" /></label><label class="full">Responsable<input name="manager" placeholder="Nom du responsable" /></label><label class="full">Description<textarea name="description" rows="4" placeholder="Informations utiles..."></textarea></label></div><div class="modal-actions"><button type="button" class="outline-button" data-close="companyDialog">Annuler</button><button type="submit" class="primary-button">Ajouter</button></div></form></dialog>
+
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
