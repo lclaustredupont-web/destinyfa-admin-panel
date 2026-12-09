@@ -5,7 +5,10 @@ const defaultData={groups:[
 {name:'Organisation',limit:4,description:'Groupes avec une maison ou une villa comme territoire.',items:[{name:'Mendoza',taken:false},{name:'Triarka',taken:false},{name:'Maison Noir',taken:false},{name:'Brésiliens',taken:false}]},
 {name:'MC',limit:3,description:'Groupes de taille moyenne avec un QG et une rue comme territoire.',items:[{name:'Lost MC',taken:false},{name:'Grim Reaper',taken:false},{name:'Blue Reaper',taken:false}]},
 {name:'Gangs',limit:10,description:'Gangs et crews présents dans les quartiers de Los Santos.',items:[{name:'Gitan',taken:false},{name:'Vagos',taken:true},{name:'F4L',taken:false},{name:'Ballas',taken:true},{name:'Marabunta',taken:false},{name:'Pinky',taken:true},{name:'Oblocks',taken:false},{name:'Red of Street',taken:true},{name:'Aztecas',taken:false},{name:'Pirate Somalien',taken:false}]}
-],reports:[{title:'Bienvenue sur DestinyFA',category:'Actualité',content:'Retrouve ici les groupes illégaux, les actualités officielles et les informations utiles pour trouver ta place dans Los Santos.',date:new Date().toISOString()}]};
+],reports:[
+  {title:'Bienvenue sur DestinyFA',category:'Actualité',content:'Retrouve ici les groupes illégaux, les actualités officielles et les informations utiles pour trouver ta place dans Los Santos.',date:'2026-12-09'},
+  {title:'Passage en Defcon 5',category:'Information',content:'Le passage en Defcon 5 rend les libertés illégales plus larges, à vous d’en profiter.',date:'2026-12-09'}
+]};
 
 const data=structuredClone(defaultData);
 const $=s=>document.querySelector(s);
